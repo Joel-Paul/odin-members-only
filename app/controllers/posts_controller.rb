@@ -9,7 +9,7 @@ class PostsController < ApplicationController
     @post = Post.new(post_params)
     @post.user = current_user
     if @post.save
-      redirect_to :index
+      redirect_to posts_url
     else
       render :new, status: unprocessable_entity
     end
