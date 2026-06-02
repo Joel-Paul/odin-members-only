@@ -1,0 +1,10 @@
+<h2>Posts</h2>
+
+<% @posts.each do |post| %>
+  <div>
+    <% if user_signed_in? %>
+      <strong><%= current_user.name %>:</strong>
+    <% end %>
+    <%= post.content %>
+  </div>
+<% end %>

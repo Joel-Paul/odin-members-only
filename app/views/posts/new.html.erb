@@ -1,0 +1,12 @@
+<h2>New Post</h2>
+
+<%= form_with model: @post do |f| %>
+  <div class="field">
+    <p><%= f.label :content %></p>
+    <p><%= f.textarea :content %></p>
+  </div>
+
+  <div class="actions">
+    <%= f.submit "Post" %>
+  </div>
+<% end %>
